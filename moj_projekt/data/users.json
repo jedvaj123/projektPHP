@@ -1,0 +1,12 @@
+[
+    {
+        "id": "b763182c497252fc",
+        "first_name": "Pero",
+        "last_name": "Perić",
+        "email": "pperic@gmail.com",
+        "username": "pperic",
+        "password_hash": "$2y$10$0WUgEGBIdFKfle5werOaeOBuWq3K3o9REvW.kt9qpQFFlaefk.Sr6",
+        "role": "user",
+        "created_at": "2026-01-11 14:26:30"
+    }
+]
